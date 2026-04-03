@@ -1,16 +1,2 @@
 node_modules
-.expo
-.expo-shared
-dist
-web-build
-coverage
 .env
-.env.*
-*.keystore
-*.p12
-*.pem
-*.p8
-*.pfx
-*.p7b
-*.p7c
-*.mobileprovision
