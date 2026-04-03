@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "Mini Photo Vault",
+    "slug": "mini-photo-vault",
+    "scheme": "miniphotovault",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "platforms": [
+      "android",
+      "ios"
+    ],
+    "userInterfaceStyle": "dark",
+    "jsEngine": "hermes",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "plugins": [
+      "expo-dev-client",
+      "expo-camera",
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Mini Photo Vault uses your location while preparing a photo upload."
+        }
+      ],
+      "expo-asset"
+    ],
+    "android": {
+      "package": "com.miniphotovault.app",
+      "permissions": [
+        "CAMERA",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION"
+      ]
+    },
+    "ios": {
+      "bundleIdentifier": "com.miniphotovault.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Mini Photo Vault needs camera access to capture photos.",
+        "NSLocationWhenInUseUsageDescription": "Mini Photo Vault uses your location while preparing a photo upload."
+      }
+    },
+    "updates": {
+      "fallbackToCacheTimeout": 0
+    }
+  }
+}
